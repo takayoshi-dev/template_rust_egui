@@ -73,10 +73,6 @@ ZedのDevContainer機能を用いており、ビルドはコンテナ内で行�
 - バイナリ名は `Cargo.toml` の `name` で変更できます(デフォルトは `template_egui`)。
 - 念のため `ls -l` で、ユーザーに実行権があることを確認してください。
 
-## ライセンス
-
-[MIT License](./LICENSE)
-
 ## 更新履歴
 
 詳しくは [CHANGELOG.md](./CHANGELOG.md) をご覧ください。
