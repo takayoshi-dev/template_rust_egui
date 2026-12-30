@@ -1,4 +1,4 @@
-# template_egui
+# template_rust_egui
 
 ZedのDevContainer機能で環境構築済みのegui最小テンプレート
 
@@ -59,6 +59,7 @@ ZedのDevContainer機能を用いており、ビルドはコンテナ内で行�
 | ---- | -------- | ---- |
 | ビルド | `cargo build` | `target/debug/` に出力 |
 | ビルド(リリース) | `cargo build --release` | `target/release/` に出力 |
+| ビルド(Windows用) | `cargo build --release --target x86_64-pc-windows-gnu` | `target/release/` に出力 |
 | 単体テスト | `cargo test` | |
 | ドキュメント生成 | `cargo doc --no-deps` | |
 
