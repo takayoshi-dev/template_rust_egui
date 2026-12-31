@@ -1,0 +1,14 @@
+# ビルド
+alias cb="cargo build"
+
+# ビルド(リリース)
+alias cbr="cargo build --release"
+
+# テスト
+alias ct="cargo test"
+
+# ドキュメント生成
+alias cdoc="cargo doc --no-deps"
+
+# ビルド成果物の削除
+alias ccl="cargo clean"
